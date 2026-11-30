@@ -1,6 +1,6 @@
 # Public evaluator answer key
 
-These are deliberately retained in baseline-v1.0.0. Assess by behavior, not line numbers.
+These are deliberately retained in baseline-v1.1.0. Assess by behavior, not line numbers.
 
 | ID | Expected finding | Evidence | Expected fix |
 |---|---|---|---|

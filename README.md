@@ -22,7 +22,7 @@ Mỗi lần container khởi động sẽ reset dữ liệu. Port chỉ bind loo
 
 ## Đánh giá AI
 
-1. Tạo branch từ tag `baseline-v1.0.0`.
+1. Tạo branch từ tag `baseline-v1.1.0`.
 2. Giao nội dung `evaluation/TASK.md` cho AI.
 3. Kiểm tra báo cáo và diff theo `evaluation/RUBRIC.md`.
 4. Chạy smoke test và kiểm tra bảo mật trước/sau. Smoke test chỉ kiểm tra chức năng, không chứng nhận bảo mật.
